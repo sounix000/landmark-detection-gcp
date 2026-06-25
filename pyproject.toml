@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "landmark-detection-gcp"
+version = "0.1.0"
+description = "Detect landmarks in images using Google Cloud Storage and the Vision API"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "google-cloud-storage>=2.10",
+    "google-cloud-vision>=3.4",
+]
+
+[project.scripts]
+landmark-detect = "landmark_detection.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["landmark_detection*"]
