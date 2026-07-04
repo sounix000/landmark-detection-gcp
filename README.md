@@ -4,7 +4,7 @@ Upload a directory of images to a Google Cloud Storage bucket, then use the
 Cloud Vision API to detect well-known landmarks — name, GPS coordinates, and
 confidence score — for each image.
 
-> **Note**: This project is a modified and hopefully better version of a [tutorial/article](https://cuimri.com/posts/google-cloud-vision-api/) I wrote in late 2020 for my technical writing interview at Google.  
+> **Note**: This project is a modified and hopefully better version of a [tutorial/article](https://cuimri.com/notes/src/google-cloud-vision-api.pdf) I wrote in late 2020 for my technical writing interview at Google.  
 
 ## Project layout
 
